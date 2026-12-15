@@ -31,25 +31,9 @@ Playwright-JS-TS-Automation-Testing-from-Scratch-Framework/
 └── PlayWrightAutomation/
     ├── .github/                              # CI workflows
     ├── APITesting/                           # API calls, storageState & network interception
-    │   ├── fixturesDemo.spec.js              # Tests using custom login/order fixtures
-    │   ├── NetworkTest.spec.js               # Request & response interception examples
-    │   ├── WebAPIPart1.spec.js               # API authentication & order creation
-    │   ├── WebAPIPart1-Refactor.spec.js      # Refactored hybrid API + UI flow
-    │   └── WebAPIPart2.spec.js               # Session persistence using storageState
     ├── eventHubTests/                        # EventHub UI & API test suites
-    │   ├── EventHubAPITestingCases.spec.js   # EventHub API test cases
-    │   └── EventHubTestCases.spec.js         # EventHub end-to-end UI scenarios
     ├── tests/                                # Core Web UI automation practices
-    │   ├── BuyProduct.spec.js                # End-to-end product purchase flow
-    │   ├── ClientLogin.spec.js               # Login and dynamic elements handling
-    │   ├── GetBy.spec.js                     # Playwright built-in GetBy locators
-    │   ├── MoreValidations.spec.js           # Dialogs/alerts, hidden elements & iframes
-    │   ├── RefactorBuyProduct.spec.js        # Refactored e-commerce purchase test
-    │   ├── UIBasicsTest.spec.js              # Browser context, page navigation & basic selectors
-    │   └── WindowsAndTabs.spec.js            # Child windows and multiple tabs handling
     ├── utils/                                # Custom Playwright fixtures
-    │   ├── eventHubFixtures.js               # Fixtures for EventHub API/UI tests
-    │   └── fixtures.js                       # Fixtures for e-commerce authentication & orders
     ├── .gitignore
     ├── package.json
     ├── package-lock.json
@@ -92,9 +76,3 @@ Run these commands from the `PlayWrightAutomation/` directory:
 | `npx playwright test --ui` | Open Playwright UI Mode |
 | `npx playwright test --debug` | Open Playwright Inspector for step-by-step debugging |
 | `npx playwright show-report` | View the last HTML test report |
-
----
-
-## 👤 Author
-
-**Sebastián Mina** — [@sebastianmina0](https://github.com/sebastianmina0)
