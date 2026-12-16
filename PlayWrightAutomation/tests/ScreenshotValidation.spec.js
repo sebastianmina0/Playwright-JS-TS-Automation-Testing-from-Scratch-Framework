@@ -14,3 +14,9 @@ test("Screenshot validation and visual comparision", async({page}) => {
     await page.screenshot({path: 'screenshot.png'})
     await expect(page.locator("#displayed-text")).toBeHidden()
 })
+
+test("Visual", async({page}) => {
+
+    await page.goto("https://www.rediff.com")
+    expect(await page.screenshot()).toMatchSnapshot('landing.png')
+})
