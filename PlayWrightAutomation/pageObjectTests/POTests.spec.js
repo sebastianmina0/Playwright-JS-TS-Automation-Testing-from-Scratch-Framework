@@ -3,22 +3,45 @@ import LoginPage from '../pageObjects/LoginPage'
 import DashboardPage from '../pageObjects/DashboardPage'
 
 //Using JSON file for the data
-import data from '../utils/Data.json' with {type: 'json'}
+import dataSet from '../utils/Data.json' with {type: 'json'}
+//Import data as fixture
+import customTest from '../utils/testData'
 
-test("Login Page, Search Product, Add To Cart - POM", async({page}) => {
+for(const data of dataSet){
 
-    const loginPage = new LoginPage(page)
-    await loginPage.goToPage()
-    await loginPage.validLogin(data.userEmail,data.password)
+    test(`Login Page, Search Product, Add To Cart - POM ${data.productName}`, async({page}) => {
 
-    await page.locator(".card-body b").first().waitFor();
-    const titles = await page.locator(".card-body b").allTextContents();
-    console.log(titles);
+        const loginPage = new LoginPage(page)
+        await loginPage.goToPage()
+        await loginPage.validLogin(data.userEmail,data.password)
 
-    const dashBoardPage = new DashboardPage(page)
-    await dashBoardPage.searchProductAddCart(data.productName)
-    await dashBoardPage.navigateToCart()
-    await page.waitForLoadState('networkidle')
-    await expect(page).toHaveURL("https://rahulshettyacademy.com/client/#/dashboard/cart")
+        await page.locator(".card-body b").first().waitFor();
+        const titles = await page.locator(".card-body b").allTextContents();
+        console.log(titles);
 
-})
+        const dashBoardPage = new DashboardPage(page)
+        await dashBoardPage.searchProductAddCart(data.productName)
+        await dashBoardPage.navigateToCart()
+        await page.waitForLoadState('networkidle')
+        await expect(page).toHaveURL("https://rahulshettyacademy.com/client/#/dashboard/cart")
+
+    })
+}
+
+customTest("Login Page, Search Product, Add To Cart - POM", async({page, OrderData}) => 
+    {
+        const loginPage = new LoginPage(page)
+        await loginPage.goToPage()
+        await loginPage.validLogin(OrderData.userEmail,OrderData.password)
+
+        await page.locator(".card-body b").first().waitFor();
+        const titles = await page.locator(".card-body b").allTextContents();
+        console.log(titles);
+
+        const dashBoardPage = new DashboardPage(page)
+        await dashBoardPage.searchProductAddCart(OrderData.productName)
+        await dashBoardPage.navigateToCart()
+        await page.waitForLoadState('networkidle')
+        await expect(page).toHaveURL("https://rahulshettyacademy.com/client/#/dashboard/cart")
+    }
+)
