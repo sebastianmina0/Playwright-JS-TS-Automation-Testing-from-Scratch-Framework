@@ -18,7 +18,16 @@ export default defineConfig({
   //testDir: './eventHubTests',
   //testDir: './APITesting',
   testDir: './pageObjectTests',
-  reporter: 'html',
+  //reporter: 'html',
+  reporter: [
+    ['line'],
+    [
+      'allure-playwright',
+      {
+        resultsDir: 'allure-results',
+      },
+    ],
+  ],
   projects: 
   [
     {
@@ -35,7 +44,7 @@ export default defineConfig({
           //video: 'retain-on-failure' //Record video for each test, but remove all videos from successful tests
       }
     },
-    {
+    /*{
       name: 'safari',
       use: 
       {
@@ -61,9 +70,9 @@ export default defineConfig({
           screenshot: 'off',
           viewport: {width:720, height:720},
           ignoreHTTPSErrors: true,
-          video: 'retain-on-failure'
+          //video: 'retain-on-failure'
       }
-    }
+    }*/
 
   ],
   timeout: 30000,

@@ -9,8 +9,10 @@
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
-    "@playwright/test": "^1.63.0",
-    "@types/node": "^26.5.1"
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.5.1",
+    "allure": "^3.34.1",
+    "allure-playwright": "^3.16.0"
   },
   "dependencies": {
     "exceljs": "^4.4.0"
