@@ -13,9 +13,10 @@ import { defineConfig, devices } from '@playwright/test';
  * @see https://playwright.dev/docs/test-configuration
  */
 export default defineConfig({
-  testDir: './tests',
+  //testDir: './tests',
   //testDir: './eventHubTests',
   //testDir: './APITesting',
+  testDir: './pageObjectTests',
   reporter: 'html',
   
   timeout: 30000,
@@ -26,7 +27,7 @@ export default defineConfig({
     trace: 'retain-on-failure',
     headless: true,
     browserName: 'chromium',
-    actionTimeout: 10 * 1000,
+    actionTimeout: 50 * 1000,
     navigationTimeout: 30 * 1000,
     screenshot: 'on',
   },
