@@ -31,7 +31,7 @@ for(const data of dataSet){
     })
 }
 
-customTest("Login Page, Search Product, Add To Cart - POM", async({page, OrderData}) => 
+customTest("@Web Login Page, Search Product, Add To Cart - POM", async({page, OrderData}) => 
     {
         const loginPage = new LoginPage(page)
         await loginPage.goToPage()
