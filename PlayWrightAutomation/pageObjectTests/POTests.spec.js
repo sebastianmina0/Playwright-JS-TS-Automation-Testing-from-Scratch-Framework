@@ -7,6 +7,9 @@ import dataSet from '../utils/Data.json' with {type: 'json'}
 //Import data as fixture
 import customTest from '../utils/testData'
 
+//test.describe.configure({mode: "parallel"})
+//test.describe.configure({mode: "serial"})
+
 for(const data of dataSet){
 
     test(`Login Page, Search Product, Add To Cart - POM ${data.productName}`, async({page}) => {

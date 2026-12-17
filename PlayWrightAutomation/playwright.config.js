@@ -13,6 +13,7 @@ import { defineConfig, devices } from '@playwright/test';
  * @see https://playwright.dev/docs/test-configuration
  */
 export default defineConfig({
+  retries: 1,
   //testDir: './tests',
   //testDir: './eventHubTests',
   //testDir: './APITesting',
@@ -31,7 +32,7 @@ export default defineConfig({
           navigationTimeout: 30 * 1000,
           screenshot: 'on',
           ignoreHTTPSErrors: true,
-          video: 'retain-on-failure' //Record video for each test, but remove all videos from successful tests
+          //video: 'retain-on-failure' //Record video for each test, but remove all videos from successful tests
       }
     },
     {
