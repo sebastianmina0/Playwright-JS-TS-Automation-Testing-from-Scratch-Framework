@@ -42,7 +42,7 @@ Playwright-JS-TS-Automation-Testing-from-Scratch-Framework/
 ├── JavaScript+Code+files.zip                  # Reference JavaScript code archive
 ├── README.md                                  # Project documentation
 └── screenshot-element.png                     # Captured element screenshot artifact
-
+```
 ---
 
 ## ⚙️ Setup & Installation
