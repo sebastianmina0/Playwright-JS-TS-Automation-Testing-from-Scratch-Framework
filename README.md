@@ -24,21 +24,24 @@ This repository tracks practical implementations and concepts from the course cu
 
 ---
 
-## 📂 Project Structure
+## 📁 Project Structure
 
 ```text
 Playwright-JS-TS-Automation-Testing-from-Scratch-Framework/
-└── PlayWrightAutomation/
-    ├── .github/                              # CI workflows
-    ├── APITesting/                           # API calls, storageState & network interception
-    ├── eventHubTests/                        # EventHub UI & API test suites
-    ├── tests/                                # Core Web UI automation practices
-    ├── utils/                                # Custom Playwright fixtures
-    ├── .gitignore
-    ├── package.json
-    ├── package-lock.json
-    └── playwright.config.js                  # Playwright configuration (browsers, timeouts, reporters)
-```
+├── .github/                                   # GitHub Actions CI/CD workflows
+├── .playwright-mcp/                           # Playwright MCP server logs and artifacts
+├── .vscode/                                   # VS Code workspace and MCP configuration
+├── ExcelJSUtil/                               # ExcelJS utilities for data-driven testing
+├── PlayWrightAutomaion-TypeScript/            # TypeScript Playwright automation framework
+├── PlayWrightAutomation/                      # Core JavaScript Playwright framework (UI, API & Cucumber BDD)
+├── PlayWrightAutomation - AI Agents/          # Playwright AI Agents (Planner, Generator, Healer)
+├── PlayWrightAutomation - Playwright CLI/     # Playwright CLI & agent skills setup
+├── .gitignore                                 # Git ignored files and directories
+├── .mcp.json                                  # MCP server configuration
+├── greenkart_test_plan.md                     # Generated test plan for GreenKart
+├── JavaScript+Code+files.zip                  # Reference JavaScript code archive
+├── README.md                                  # Project documentation
+└── screenshot-element.png                     # Captured element screenshot artifact
 
 ---
 
